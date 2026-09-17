@@ -2,18 +2,5 @@
 Hello friend! 👋<br><br>🚀 Back-end student exploring the areas of what I can develop.<br><br>💻 Currently coding with:<br><br>- 🌐 **Back-End:** [java,python,SQL]<br>- 🛠️ **Tools:** [ eclipse,VsCode]<br>- 📚 **Learning:** [Starting my studies with Java end python]<br><br>🌱Always eager to learn and improve.<br>Passionate about clean and efficient code.<br>⚡️Let's connect! Find me [here or link your social profiles].<br><br>💬 "Clean code is king!" 💬
 
 
-## 🌐 Socials:
- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_daviveloso/)
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300748F.svg?style=flat-square&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=DaviVeloso&show_icons=true&theme=radical&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=DaviVeloso&theme=radical&hide_border=true)
-
-
-
 
 
